@@ -131,6 +131,6 @@ def resultats_memoire(chemin):
     fig, ax = plt.subplots(figsize=(10, 4.6))
     b = ax.bar(methodes, r2, color=[GRIS, GRIS, GRIS, ORANGE], width=0.6)
     ax.bar_label(b, labels=[f"{v:.3f}".replace(".", ",") for v in r2], padding=3)
-    ax.set_ylim(0, 1); ax.set_ylabel("R² sur forages de test indépendants")
+    ax.set_ylim(0, 1); ax.set_ylabel("R² sur le jeu de test (20 % des composites)")
     ax.set_title("Précision de l'estimation de Fe % par méthode (gisement réel, 30 forages)")
     fig.tight_layout(); fig.savefig(chemin, dpi=170); plt.close(fig)
